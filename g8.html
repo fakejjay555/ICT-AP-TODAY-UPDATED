@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 8 Physics</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+align-items:start;
+}
+
+.topic{
+background:#f2f2f2;
+padding:18px;
+border-radius:12px;
+cursor:pointer;
+font-weight:bold;
+text-align:center;
+transition:0.2s;
+}
+
+.topic:hover{
+background:#e6e6e6;
+transform:scale(1.03);
+}
+
+.topic-content{
+display:none;
+background:white;
+padding:15px;
+border-radius:10px;
+margin-top:8px;
+text-align:left;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<header>
+<h1>🌟 Grade 8 Physics 🌟</h1>
+</header>
+
+<nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="g7.html">🌟 Grade 7</a>
+    <a href="g8.html">⚡ Grade 8</a>
+    <a href="g9.html">🚀 Grade 9</a>
+    <a href="members.html">🙎 Members</a>
+    <a href="practice.html">📃 Practice</a>
+</nav>
+
+
+<div class="container">
+<div class="card">
+
+<h2>📚 Topics</h2>
+
+<div class="grid">
+
+<!-- Chapter 1 -->
+<div>
+<div class="topic" onclick="toggleTopic(1)">
+Chapter 1. Thermal Physics 1
+</div>
+
+<div class="topic-content" id="topic1">
+
+<h3>1.1 Molecule Concept and Brownian Movement</h3>
+<ul>
+<li>Matter is made of tiny particles called <b>molecules</b>.</li>
+<li>Molecules are always <b>moving randomly</b>.</li>
+<li><b>Brownian Motion</b>: random movement of small particles in a fluid caused by collisions with molecules.</li>
+</ul>
+
+<h3>1.2 Why Kelvin Is the SI Unit</h3>
+<ul>
+<li>SI unit of temperature: <b>Kelvin (K)</b></li>
+<li><b>0 K</b> is called <b>absolute zero</b></li>
+<li>Kelvin has <b>no negative values</b></li>
+</ul>
+
+<p class="formula"><b>Formula:</b> K = Celsius + 273</p>
+
+<h3>1.3 Thermal Expansion (Solid and Liquid)</h3>
+<ul>
+<li>Heating → particles move faster → material expands.</li>
+<li>Types of expansion in solids:
+    <ul>
+        <li>Linear expansion</li>
+        <li>Area expansion</li>
+        <li>Volume expansion</li>
+    </ul>
+</li>
+<li>Liquids expand more than solids.</li>
+</ul>
+
+<h3>1.4 Applications and Consequences</h3>
+
+<p><b>Applications</b></p>
+<ul>
+<li>Railway gaps</li>
+<li>Expansion joints in bridges</li>
+<li>Thermometers</li>
+</ul>
+
+<p><b>Problems</b></p>
+<ul>
+<li>Cracking roads</li>
+<li>Burst pipes</li>
+</ul>
+
+<h3>1.5 Anomalous Expansion of Water</h3>
+<ul>
+<li>Water behaves differently between <b>0°C – 4°C</b>.</li>
+<li>At <b>4°C</b>, water has the <b>highest density</b>.</li>
+<li>Ice floats because solid water is <b>less dense than liquid water</b>.</li>
+</ul>
+
+<h3>1.6 Thermal Expansion in Gas</h3>
+<ul>
+<li>Gas <b>expands when heated</b>.</li>
+<li>If the <b>volume is fixed</b>, the <b>pressure increases</b>.</li>
+<li>This behavior is explained by the <b>Gas Laws</b>.</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- Chapter 2 -->
+<div>
+<div class="topic" onclick="toggleTopic(2)">
+Chapter 2. Thermal Physics 2
+</div>
+
+<div class="topic-content" id="topic2">
+
+<h2>Chapter 2: Thermal Physics 2</h2>
+
+<h3>2.1 Heat Capacity and Specific Heat Capacity</h3>
+<ul>
+<li><b>Heat Capacity</b>: amount of heat needed to change the temperature of an object.</li>
+<li><b>Specific Heat Capacity</b>: heat needed to raise the temperature of <b>1 kg of a substance by 1°C</b>.</li>
+</ul>
+
+<h3>2.2 Specific Latent Heat</h3>
+<ul>
+<li>Heat needed to change the <b>state of a substance</b> without changing temperature.</li>
+<li>Examples: <b>melting</b> and <b>boiling</b>.</li>
+</ul>
+
+<h3>2.3 Boiling vs Evaporation</h3>
+<ul>
+<li><b>Boiling</b>: happens throughout the liquid at a fixed temperature.</li>
+<li><b>Evaporation</b>: happens only at the surface and can occur at any temperature.</li>
+</ul>
+
+<h3>2.4 Heating and Cooling Curve</h3>
+<ul>
+<li>Graph showing <b>temperature change over time</b>.</li>
+<li>Flat sections show <b>phase changes</b> (melting or boiling).</li>
+</ul>
+
+<h3>2.5 Black’s Principle</h3>
+<ul>
+<li>Heat lost by a hot object = heat gained by a cold object.</li>
+</ul>
+
+<h3>2.6 Heat Transfer</h3>
+<ul>
+<li><b>Conduction</b>: heat transfer through solids.</li>
+<li><b>Convection</b>: heat transfer through liquids and gases.</li>
+<li><b>Radiation</b>: heat transfer through electromagnetic waves.</li>
+</ul>
+
+<h3>2.7 Applications of Energy Transfer</h3>
+<ul>
+<li>Cooking utensils</li>
+<li>Thermal insulation</li>
+<li>Solar heaters</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- Chapter 3 -->
+<div>
+<div class="topic" onclick="toggleTopic(3)">
+Chapter 3. Wave & Sound
+</div>
+
+<div class="topic-content" id="topic3">
+
+<h2>Chapter 3: Wave & Sound</h2>
+
+<h3>3.1 Vibration Properties</h3>
+<ul>
+<li><b>Frequency</b>: number of vibrations per second.</li>
+<li><b>Period</b>: time for one vibration.</li>
+<li><b>Amplitude</b>: maximum displacement from equilibrium.</li>
+</ul>
+
+<h3>3.2 Wave Motion</h3>
+<ul>
+<li><b>Wavelength</b>: distance between two wave peaks.</li>
+<li><b>Wave Speed</b>: speed at which a wave travels.</li>
+</ul>
+
+<h3>3.3 Types of Waves</h3>
+<ul>
+<li><b>Transverse waves</b>: vibration perpendicular to wave direction.</li>
+<li><b>Longitudinal waves</b>: vibration parallel to wave direction.</li>
+</ul>
+
+<h3>3.4 Mechanical vs Electromagnetic Waves</h3>
+<ul>
+<li><b>Mechanical waves</b> need a medium.</li>
+<li><b>Electromagnetic waves</b> can travel through vacuum.</li>
+</ul>
+
+<h3>3.5 Nature of Sound</h3>
+<ul>
+<li>Sound is produced by <b>vibrating objects</b>.</li>
+<li>Sound travels through <b>solids, liquids, and gases</b>.</li>
+</ul>
+
+<h3>3.6 Pitch, Loudness, and Timbre</h3>
+<ul>
+<li><b>Pitch</b>: related to frequency.</li>
+<li><b>Loudness</b>: related to amplitude.</li>
+<li><b>Timbre</b>: quality of sound.</li>
+</ul>
+
+<h3>3.7 Natural Frequency and Resonance</h3>
+<ul>
+<li>Objects vibrate naturally at their <b>natural frequency</b>.</li>
+<li><b>Resonance</b> occurs when vibration matches the natural frequency.</li>
+</ul>
+
+<h3>3.8 Audible Frequency Range</h3>
+<ul>
+<li>Humans hear frequencies between <b>20 Hz – 20,000 Hz</b>.</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- Chapter 4 -->
+<div>
+<div class="topic" onclick="toggleTopic(4)">
+Chapter 4. Wave Behavior (Light)
+</div>
+
+<div class="topic-content" id="topic4">
+
+<h2>Chapter 4: Wave Behavior (Light)</h2>
+
+<h3>Electromagnetic Spectrum</h3>
+<ul>
+<li>Radio Waves</li>
+<li>Microwaves</li>
+<li>Infrared</li>
+<li>Visible Light</li>
+<li>Ultraviolet</li>
+<li>X-rays</li>
+<li>Gamma Rays</li>
+</ul>
+
+<h3>Reflection</h3>
+<ul>
+<li>Law of Reflection</li>
+<li>Reflection of sound</li>
+<li>Reflection of light</li>
+</ul>
+
+<h3>Refraction</h3>
+<ul>
+<li>Light bends when entering another medium.</li>
+<li>Refractive index affects the bending.</li>
+<li>Real depth vs apparent depth.</li>
+</ul>
+
+<h3>Total Internal Reflection</h3>
+<ul>
+<li>Occurs when light reflects completely inside a medium.</li>
+<li>Depends on the <b>critical angle</b>.</li>
+</ul>
+
+<h3>Other Wave Behaviors</h3>
+<ul>
+<li>Superposition</li>
+<li>Diffraction</li>
+<li>Absorption</li>
+</ul>
+
+
+</div>
+</div>
+
+
+<!-- Chapter 5 -->
+<div>
+<div class="topic" onclick="toggleTopic(5)">
+Chapter 5. Lens & Mirror
+</div>
+
+<div class="topic-content" id="topic5">
+
+<h2>Chapter 5: Lens and Mirror</h2>
+
+<h3>Types</h3>
+<ul>
+<li>Concave lens</li>
+<li>Convex lens</li>
+<li>Concave mirror</li>
+<li>Convex mirror</li>
+</ul>
+
+<h3>Concepts</h3>
+<ul>
+<li>Ray diagrams</li>
+<li>Image characteristics</li>
+<li>Lens and mirror formulas</li>
+</ul>
+
+<h3>Applications</h3>
+<ul>
+<li>Magnifying glass</li>
+<li>Cameras</li>
+<li>Microscopes</li>
+</ul>
+
+<h3>Optical Instruments</h3>
+<ul>
+<li>Human eye</li>
+<li>Magnifying glass</li>
+<li>Camera</li>
+<li>Compound microscope</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- Chapter 6 -->
+<div>
+<div class="topic" onclick="toggleTopic(6)">
+Chapter 6. Matter & Atom
+</div>
+
+<div class="topic-content" id="topic6">
+
+<h2>Chapter 6: Matter and Atom</h2>
+
+<h3>States of Matter</h3>
+<ul>
+<li>Solid</li>
+<li>Liquid</li>
+<li>Gas</li>
+</ul>
+
+<h3>Atomic Structure</h3>
+<ul>
+<li>Atoms</li>
+<li>Structure of atom</li>
+<li>Atomic symbols</li>
+<li>Isotopes</li>
+</ul>
+
+<h3>Atoms and Molecules</h3>
+<ul>
+<li>Atoms and molecules</li>
+<li>Atoms and ions</li>
+</ul>
+
+<h3>Periodic Table</h3>
+<ul>
+<li>Metals and non-metals</li>
+<li>Periods and groups</li>
+</ul>
+
+<h3>Chemical Concepts</h3>
+<ul>
+<li>Elements, compounds, and mixtures</li>
+<li>Separation of mixtures</li>
+<li>Physical and chemical changes</li>
+<li>Balancing chemical equations</li>
+</ul>
+
+<h3>Acids and Bases</h3>
+<ul>
+<li>Litmus paper</li>
+<li>Phenolphthalein indicator</li>
+<li>pH tester</li>
+</ul>
+
+</div>
+</div>
+
+
+<!-- Video Button -->
+<div>
+<a href="https://www.youtube.com/watch?v=PrixaY_sjvE" target="_blank">
+<div class="topic">
+🎥 Physics Video 1
+</div>
+</a>
+</div>
+
+
+<!-- Video Button -->
+<div>
+<a href="https://www.youtube.com/watch?v=GNelfJ6IAJw" target="_blank">
+<div class="topic">
+🎥 Physics Video 2
+</div>
+</a>
+</div>
+
+<!-- Video Button -->
+<div>
+<a href="https://www.youtube.com/watch?v=CVsdXKO9xlk" target="_blank">
+<div class="topic">
+🎥 Physics Video 3
+</div>
+</a>
+</div>
+
+
+<!-- Video Button -->
+<div>
+<a href="https://www.youtube.com/watch?v=HY9n1DQHtpM" target="_blank">
+<div class="topic">
+🎥 Physics Video 4
+</div>
+</a>
+</div>
+
+<!-- Video Button -->
+<div>
+<a href="https://www.youtube.com/watch?v=FsS0nLKoaoo" target="_blank">
+<div class="topic">
+🎥 Physics Video 5
+</div>
+</a>
+</div>
+
+
+</div>
+</div>
+</div>
+
+
+<footer>
+Keep shining and learning ✨
+</footer>
+
+
+<script>
+
+function toggleTopic(num){
+
+let content = document.getElementById("topic"+num);
+
+if(content.style.display==="block"){
+content.style.display="none";
+}else{
+content.style.display="block";
+}
+
+}
+
+</script>
+
+
+</body>
+</html>

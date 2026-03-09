@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 8 Physics</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+align-items:start;
+}
+
+.topic{
+background:#f2f2f2;
+padding:18px;
+border-radius:12px;
+cursor:pointer;
+font-weight:bold;
+text-align:center;
+transition:0.2s;
+}
+
+.topic:hover{
+background:#e6e6e6;
+transform:scale(1.03);
+}
+
+.topic-content{
+display:none;
+background:white;
+padding:15px;
+border-radius:10px;
+margin-top:8px;
+text-align:left;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<header>
+<h1>🌟 Grade 8 Physics 🌟</h1>
+</header>
+
+<nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="g7.html">🌟 Grade 7</a>
+    <a href="g8.html">⚡ Grade 8</a>
+    <a href="g9.html">🚀 Grade 9</a>
+    <a href="members.html">🙎 Members</a>
+    <a href="practice.html">📃 Practice</a>
+</nav>
+
+
+<div class="container">
+<div class="card">
+
+<h2>📚 Topics</h2>
+
+<div class="grid">
+
+<!-- Chapter 1 -->
+<div>
+<div class="topic" onclick="toggleTopic(1)">
+Chapter 1 Static Electricity
+</div>
+
+<div class="topic-content" id="topic1">
+
+<h3>Electron + Proton Interaction</h3>
+<p>
+When an electron meets a proton, an <b>electric force</b> is created.
+The particles attract each other because they have opposite charges.
+</p>
+
+<h3>Charge Interaction</h3>
+<ul>
+<li>Electric charges interact through <b>electrostatic force</b>.</li>
+<li><b>Like charges repel</b> (electron–electron or proton–proton).</li>
+<li><b>Unlike charges attract</b> (electron–proton).</li>
+<li>The closer the charges, the stronger the force.</li>
+<li>The unit of electric charge is <b>Coulomb (C)</b>.</li>
+</ul>
+
+<h3>Polarization</h3>
+<p>
+Polarization happens when charges inside an object separate to different sides,
+while the object remains overall neutral.
+</p>
+
+<p><b>Example:</b>  
+When a charged object comes near a neutral object, the positive and negative
+charges shift to opposite sides.
+</p>
+
+<h3>Conductor vs Insulator</h3>
+<ul>
+<li><b>Conductor</b> → electrons move freely (example: metals).</li>
+<li><b>Insulator</b> → electrons cannot move freely (example: rubber, plastic).</li>
+</ul>
+
+<h3>Methods of Charging</h3>
+
+<p><b>1. Friction (Rubbing)</b></p>
+<ul>
+<li>Two objects are rubbed together causing electrons to move.</li>
+<li>Example: rubbing a balloon on hair.</li>
+</ul>
+
+<p><b>2. Conduction (Contact)</b></p>
+<ul>
+<li>A charged object touches another object and transfers electrons.</li>
+</ul>
+
+<p><b>3. Induction (Without touching)</b></p>
+<ul>
+<li>A charged object comes near another object and rearranges its charges.</li>
+</ul>
+
+<h3>Discharging (Grounding / Earthing)</h3>
+<p>
+Grounding removes extra charge by connecting the object to the Earth.
+Electrons flow until the object becomes neutral.
+</p>
+
+<h3>Important Terms</h3>
+<ul>
+<li><b>Neutral</b> → equal number of protons and electrons</li>
+<li><b>Charged</b> → unequal number of protons and electrons</li>
+<li><b>Negative charge</b> → more electrons</li>
+<li><b>Positive charge</b> → more protons</li>
+</ul>
+
+</div>
+</div>
+
+<!-- Chapter 6 -->
+<div>
+<div class="topic" onclick="toggleTopic(6)">
+Chapter 2 Dynamic Electricity
+</div>
+
+<div class="topic-content" id="topic6">
+
+<p>
+Series and parallel circuits are the two main ways to connect
+components in an electrical system.
+</p>
+
+<h3>Series Circuits</h3>
+<p>
+In a <b>series circuit</b>, components are connected end-to-end
+in a single line.
+</p>
+
+<ul>
+<li>There is <b>only one path</b> for current to flow.</li>
+<li>If one component stops working, the entire circuit stops.</li>
+</ul>
+
+<h3>Parallel Circuits</h3>
+<p>
+In a <b>parallel circuit</b>, components are connected across
+each other's leads.
+</p>
+
+<ul>
+<li>This creates <b>multiple paths</b> for current.</li>
+<li>All components share the <b>same voltage</b>.</li>
+</ul>
+
+<h3>Common Points</h3>
+<p>
+No matter how many components are connected,
+a purely parallel circuit never has more than
+<b>two sets of electrically common points</b>.
+</p>
+
+</div>
+</div>
+
+
+<!-- Video Button -->
+<div class="topic" onclick="toggleTopic(8)">
+🎥 Physics Video: Faraday's Law
+</div>
+
+<div class="topic-content" id="topic8">
+
+<h3>Faraday's Law Explanation</h3>
+
+<video width="100%" controls>
+<source src="Faraday.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+<p>This video explains static and dynamic electricity concepts.</p>
+
+</div>
+
+<div>
+<div class="topic" onclick="toggleTopic(9)">
+🎥 Physics Video: Bar magnet
+</div>
+
+<div class="topic-content" id="topic9">
+
+<h3>Bar magnet Explanation</h3>
+
+<video width="100%" controls>
+<source src="Magnet.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+<p>This video explains static and dynamic electricity concepts.</p>
+
+</div>
+</div>
+
+<div>
+<div class="topic" onclick="toggleTopic(10)">
+🎥 Physics Video: Electromagnet
+</div>
+
+<div class="topic-content" id="topic10">
+
+<h3>Electromagnet Explanation</h3>
+
+<video width="100%" controls>
+<source src="Electromagnet.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+<p>This video explains static and dynamic electricity concepts.</p>
+
+</div>
+</div>
+
+<!-- Video Button -->
+<div>
+<a href="https://www.youtube.com" target="_blank">
+<div class="topic">
+🎥 Physics Video 2
+</div>
+</a>
+</div>
+
+
+</div>
+</div>
+</div>
+
+
+<footer>
+Keep shining and learning ✨
+</footer>
+
+
+<script>
+
+function toggleTopic(num){
+
+let content = document.getElementById("topic"+num);
+
+if(content.classList.contains("active")){
+content.classList.remove("active");
+content.style.display="none";
+}else{
+
+document.querySelectorAll(".topic-content").forEach(c=>{
+c.classList.remove("active");
+c.style.display="none";
+});
+
+content.classList.add("active");
+content.style.display="block";
+}
+
+}
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Physics World ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>👥 Our Members</h1>
+<p>Click a member to learn more</p>
+</header>
+
+<nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="g7.html">🌟 Grade 7</a>
+    <a href="g8.html">⚡ Grade 8</a>
+    <a href="g9.html">🚀 Grade 9</a>
+    <a href="members.html">🙎 Members</a>
+    <a href="practice.html">📃 Practice</a>
+</nav>
+
+<div class="container">
+
+<div class="grid">
+
+<!-- Member 1 -->
+<div>
+<div class="topic" onclick="toggleMember(1)">
+👤 Member One
+</div>
+
+<div class="topic-content" id="member1">
+<img src="WhatsApp Image 2026-03-08 at 20.25.08.jpeg" class="member-img">
+<h3>Carrisa Anindiya Afilla</h3>
+<div class="member-role">Researcher</div>
+<p>
+Something
+</p>
+</div>
+</div>
+
+<!-- Member 2 -->
+<div>
+<div class="topic" onclick="toggleMember(2)">
+👤 Member Two
+</div>
+
+<div class="topic-content" id="member2">
+<img src="image.png" class="member-img">
+<h3>Fritz Nielsen Tanuwijaya</h3>
+<div class="member-role">Researcher & Experimentor</div>
+<p>
+Creates the physics notes, summaries, and explanations used throughout the website. & created simulations and the practice sheets
+</p>
+</div>
+</div>
+
+<!-- Member 3 -->
+<div>
+<div class="topic" onclick="toggleMember(3)">
+👤 Member Three
+</div>
+
+<div class="topic-content" id="member3">
+<img src="Screenshot 2026-03-08 210828.png" class="member-img">
+<h3>Jayden Mochran</h3>
+<div class="member-role">Web Designer</div>
+<p>
+Design and code this website
+</p>
+</div>
+</div>
+
+<!-- Member 4 -->
+<div>
+<div class="topic" onclick="toggleMember(4)">
+👤 Member Four
+</div>
+
+<div class="topic-content" id="member4">
+<img src="WhatsApp Image 2026-03-08 at 20.25.08.jpeg" class="member-img">
+<h3>Vera Sutanto</h3>
+<div class="member-role">Researcher</div>
+<p>
+Finds  physics resources, examples, and videos to support the learning materials.
+</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<footer>
+Physics Project Team ⚡
+</footer>
+
+<script>
+function toggleMember(num){
+
+let content = document.getElementById("member"+num);
+
+if(content.style.display === "block"){
+content.style.display = "none";
+}else{
+content.style.display = "block";
+}
+
+}
+</script>
+
+</body>
+</html>

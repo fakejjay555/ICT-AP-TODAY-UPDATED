@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 8 Physics</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+align-items:start;
+}
+
+.topic{
+background:#f2f2f2;
+padding:18px;
+border-radius:12px;
+cursor:pointer;
+font-weight:bold;
+text-align:center;
+transition:0.2s;
+}
+
+.topic:hover{
+background:#e6e6e6;
+transform:scale(1.03);
+}
+
+.topic-content{
+display:none;
+background:white;
+padding:15px;
+border-radius:10px;
+margin-top:8px;
+text-align:left;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<header>
+<h1>🌟 Grade 8 Physics 🌟</h1>
+</header>
+
+<nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="g7.html">🌟 Grade 7</a>
+    <a href="g8.html">⚡ Grade 8</a>
+    <a href="g9.html">🚀 Grade 9</a>
+    <a href="members.html">🙎 Members</a>
+    <a href="practice.html">📃 Practice</a>
+</nav>
+
+
+<div class="container">
+<div class="card">
+
+<h2>📚 Topics</h2>
+
+<div class="grid">
+
+<!-- Chapter 1 -->
+<div>
+<div class="topic" onclick="toggleTopic(1)">
+Chapter 1 Measurements
+</div>
+
+<div class="topic-content" id="topic1">
+
+<p>
+Unit conversion means changing the unit of a measurement without changing the actual value.
+This is done by multiplying or dividing using known relationships between units.
+</p>
+
+<h3>Common Conversions</h3>
+<ul>
+<li>1 km = 1000 m</li>
+<li>1 m = 100 cm</li>
+<li>1 cm = 10 mm</li>
+<li>1 kg = 1000 g</li>
+</ul>
+
+<p>
+Example:
+<br>
+3 km = 3000 m
+</p>
+
+</div>
+</div>
+
+<!-- Chapter 6 -->
+<div>
+<div class="topic" onclick="toggleTopic(2)">
+Chapter 2 Distance & Displacement
+</div>
+
+<div class="topic-content" id="topic2">
+
+<h2>Distance and Displacement</h2>
+
+<h3>Distance</h3>
+<p>
+Distance is the total path traveled by an object. It does not consider direction.
+Distance is a <b>scalar quantity</b>, which means it only has magnitude.
+</p>
+
+<h3>Displacement</h3>
+<p>
+Displacement is the shortest straight-line distance from the starting point to the final position.
+It includes direction, making it a <b>vector quantity</b>.
+</p>
+
+<p>
+Example: If you walk around a square and return to your starting point,
+the distance is the full path you walked, but the displacement is <b>0</b>.
+</p>
+
+</div>
+</div>
+
+<div class="topic" onclick="toggleTopic(3)">
+Chapter 3 Force
+</div>
+
+<div class="topic-content" id="topic3">
+
+<h2>Force Diagrams</h2>
+
+<p>
+A force diagram (also called a <b>free body diagram</b>) shows all the forces acting on an object.
+Forces are represented using arrows.
+</p>
+
+<ul>
+<li>Arrow direction → direction of force</li>
+<li>Arrow length → strength of force</li>
+</ul>
+
+<p>
+Example forces acting on a book sitting on a table:
+</p>
+
+<ul>
+<li>Weight (gravity) pulling downward</li>
+<li>Normal force from the table pushing upward</li>
+</ul>
+
+<p>
+If these forces are equal, the object remains at rest because the <b>net force is zero</b>.
+</p>
+
+</div>
+</div>
+
+<div class="topic" onclick="toggleTopic(4)">
+Chapter 3.1 Force
+</div>
+
+<div class="topic-content" id="topic4">
+
+<p>
+A force is a push or pull acting on an object. Forces can change the motion of an object.
+</p>
+
+<p>
+Newton’s Second Law describes the relationship between force, mass, and acceleration.
+</p>
+
+<p><b>Formula:</b></p>
+
+<p>F = m × a</p>
+
+<ul>
+<li>F = Force (Newton, N)</li>
+<li>m = Mass (kg)</li>
+<li>a = Acceleration (m/s²)</li>
+</ul>
+
+<p>
+This means that larger forces produce greater acceleration, while objects with larger mass require more force to accelerate.
+</p>
+
+<div class="topic" onclick="toggleTopic(5)">
+Chapter 4 Momentum
+</div>
+
+<div class="topic-content" id="topic5">
+
+<h2>Momentum</h2>
+
+<p>
+Momentum describes how much motion an object has. Objects with greater mass or higher velocity have more momentum.
+</p>
+
+<p><b>Formula:</b></p>
+
+<p>p = m × v</p>
+
+<ul>
+<li>p = momentum</li>
+<li>m = mass</li>
+<li>v = velocity</li>
+</ul>
+
+<p>
+Momentum is important in collisions because total momentum is conserved. This means the total momentum before a collision equals the total momentum after the collision.
+</p>
+
+<div class="topic" onclick="toggleTopic(6)">
+Chapter 5 Moment
+</div>
+
+<div class="topic-content" id="topic6">
+
+<h2>Moment (Turning Effect)</h2>
+
+<p>
+A moment measures the turning effect of a force around a pivot point.
+</p>
+
+<p><b>Formula:</b></p>
+
+<p>Moment = Force × Distance</p>
+
+<ul>
+<li>Force measured in Newtons (N)</li>
+<li>Distance measured in meters (m)</li>
+</ul>
+
+<p>
+Example: When opening a door, pushing near the handle creates a larger moment than pushing near the hinge because the distance from the pivot is greater.
+</p>
+
+
+</div>
+</div>
+
+
+<!-- Video Button -->
+<div>
+<a href="https://www.youtube.com/watch?v=B6mi1-YoRT4" target="_blank">
+<div class="topic">
+🎥 Physics Video
+</div>
+</a>
+</div>
+
+
+<!-- Video Button -->
+<div>
+<a href="https://www.youtube.com/watch?v=V8hJhTE3bUk" target="_blank">
+<div class="topic">
+🎥 Physics Video 2
+</div>
+</a>
+</div>
+
+
+</div>
+</div>
+</div>
+
+
+<footer>
+Keep shining and learning ✨
+</footer>
+
+
+<script>
+
+function toggleTopic(num){
+
+let content = document.getElementById("topic"+num);
+
+if(content.classList.contains("active")){
+content.classList.remove("active");
+content.style.display="none";
+}else{
+
+document.querySelectorAll(".topic-content").forEach(c=>{
+c.classList.remove("active");
+c.style.display="none";
+});
+
+content.classList.add("active");
+content.style.display="block";
+}
+
+}
+
+</script>
+
+
+</body>
+</html>
